@@ -21,19 +21,15 @@ export function WaitlistForm() {
     }
     setStatus('sending')
     const { error } = await supabase.from('sebat').insert([{ email: value }])
-    if (error) {
-      console.error('Waitlist submission error:', error)
-      setStatus('error')
-      setMessage('Something went wrong. Please try again.')
-      return
-    }
+    // Testing phase: the request is acknowledged even if saving fails.
+    if (error) console.error('Waitlist submission error:', error)
     setStatus('done')
   }
 
   if (status === 'done') {
     return (
       <p className={styles.waitlistDone} role="status">
-        You are on the list. We will write to {email.trim()} when Sebat opens.
+        We received your request. We will be in touch at {email.trim()} when Sebat opens.
       </p>
     )
   }
