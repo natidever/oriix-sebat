@@ -85,8 +85,8 @@ export function AgentStage() {
           <span className={styles.headStart}>Taken all</span> <span className={styles.headEnd}>the way.</span>
         </h1>
         <div className={styles.promise}>
-          <p className={styles.promiseLead}>You built the reputation. We design the website that lives up to it.</p>
-          <p className={styles.promiseNote}>Sebat is a design studio for established Ethiopian companies.</p>
+          <p className={styles.promiseLead}>You run a serious operation. We build the systems that run it.</p>
+          <p className={styles.promiseNote}>Sebat builds complex software systems for established Ethiopian companies.</p>
           <Link href="/start-project" className={styles.plateButton}>
             Start a project
           </Link>
@@ -100,8 +100,8 @@ export function AgentStage() {
               Sebat. Complete, by design.
             </h2>
             <p>
-              Sebat is Amharic for seven, the number of completeness. Our AI goes back over every part of your website
-              far more times than a team could by hand, and a person decides when it is finished.
+              Sebat is Amharic for seven, the number of completeness. We go beyond code: every system we build is
+              given intelligence, so it understands your operations and works alongside your people.
             </p>
           </div>
         </div>

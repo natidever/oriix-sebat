@@ -5,7 +5,7 @@ import styles from './home.module.css'
 
 const PASSES = 48
 
-/** Refinement passes: grey is where most sites stop, hot is how far we carry on. */
+/** Grey is where most software stops at code, hot is the intelligence we build in beyond it. */
 export function Passes() {
   const ref = useRef<HTMLDivElement>(null)
 

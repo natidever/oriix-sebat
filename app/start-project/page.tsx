@@ -1,31 +1,46 @@
+import type { Metadata, Viewport } from 'next'
+import { Mona_Sans } from 'next/font/google'
 import Link from 'next/link'
-import { ArrowLeft } from 'lucide-react'
-import StartProjectForm from '../start-project-form'
+import { GLYPH_PATH, GLYPH_VIEWBOX } from '@/components/home/glyph'
+import styles from '@/components/home/home.module.css'
+import { WaitlistForm } from '@/components/home/waitlist-form'
+
+const mona = Mona_Sans({ subsets: ['latin'], axes: ['wdth'], variable: '--font-mona' })
+
+export const metadata: Metadata = {
+  title: 'Sebat | Early access',
+}
+
+export const viewport: Viewport = {
+  colorScheme: 'dark',
+  themeColor: '#0B0C0D',
+}
 
 export default function StartProjectPage() {
   return (
-    <main className="min-h-screen bg-background text-foreground">
-      <header className="mx-auto flex w-full max-w-7xl items-center justify-between px-5 py-6 md:px-8 lg:px-12">
-        <Link
-          href="/"
-          className="flex items-center gap-2 font-serif text-xl font-semibold tracking-[-0.04em]"
-          aria-label="Sebat home"
-        >
-          <span className="flex size-8 items-center justify-center rounded-full border border-foreground font-sans text-lg font-bold leading-none">
-            ፯
-          </span>
+    <main data-world="graphite" className={`${styles.home} ${styles.waitlist} ${mona.variable}`}>
+      <header className={styles.header}>
+        <Link href="/" className={styles.logo} aria-label="Sebat home">
+          <svg viewBox={GLYPH_VIEWBOX} aria-hidden="true">
+            <path d={GLYPH_PATH} />
+          </svg>
           <span>Sebat</span>
         </Link>
-        <Link
-          href="/"
-          className="group flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
-        >
-          <ArrowLeft size={15} className="transition-transform group-hover:-translate-x-0.5" />
-          Back to studio
+        <span />
+        <Link href="/" className={styles.headerAction}>
+          Back to home
         </Link>
       </header>
 
-      <StartProjectForm />
+      <section className={styles.waitlistBody} aria-labelledby="waitlist-title">
+        <h1 id="waitlist-title" className={styles.display}>
+          Sebat opens soon.
+        </h1>
+        <p className={styles.waitlistLead}>
+          We are taking on a small number of companies first. Leave your email and we will be in touch when we open.
+        </p>
+        <WaitlistForm />
+      </section>
     </main>
   )
 }

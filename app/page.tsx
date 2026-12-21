@@ -4,9 +4,8 @@ import { Mona_Sans } from 'next/font/google'
 import Link from 'next/link'
 import { AgentStage } from '@/components/home/agent-stage'
 import { GLYPH_PATH, GLYPH_VIEWBOX } from '@/components/home/glyph'
-import styles from '@/components/home/home.module.css'
 import { Passes } from '@/components/home/passes'
-import { WorkStack, type Project } from '@/components/home/work-stack'
+import styles from '@/components/home/home.module.css'
 
 const mona = Mona_Sans({ subsets: ['latin'], axes: ['wdth'], variable: '--font-mona' })
 
@@ -15,32 +14,25 @@ export const viewport: Viewport = {
   themeColor: '#0B0C0D',
 }
 
-const projects: Project[] = [
-  { name: 'Aaron Events', type: 'Orthodox wedding planner', year: '2025', image: '/projects/aaron-events.png', link: 'https://aaron-events.netlify.app/' },
-  { name: 'BlockBar', type: 'Rare wines and liqueurs', year: '2025', image: '/projects/black-bar.png', link: 'https://blockbar.com/' },
-  { name: 'Carra Market', type: 'Lottery platform with physical prizes', year: '2025', image: '/projects/carra.png', link: 'https://carramarket.com/' },
-  { name: 'Maraki Cleaning Service', type: 'Cleaning service for corporates and homes', year: '2024', image: '/projects/maraki-cleaning-service.png', link: 'https://marakicleaning.netlify.app/' },
-]
-
 const stages = [
-  { title: 'Understand', text: 'What your company does, who it serves, and what the website has to say about it.' },
-  { title: 'Design', text: 'One clear direction, drawn around you and shown to you early.' },
-  { title: 'Refine', text: 'Layout, detail, copy and interaction, gone over again and again.' },
-  { title: 'Finish', text: 'A person looks at the whole of it and decides whether it is ready.' },
+  { title: 'Remembers', text: 'Every record, decision and exception becomes context the system can draw on.' },
+  { title: 'Understands', text: 'It reads its own data and tells you what is happening in your company, in plain language.' },
+  { title: 'Anticipates', text: 'It flags the delay, the shortage or the risk before someone has to go looking for it.' },
+  { title: 'Acts', text: 'Routine decisions are handled for you. People step in where judgement matters.' },
 ]
 
 const questions = [
   {
-    q: 'Where does AI come in?',
-    a: 'Sebat uses AI across the whole project, from strategy and design to copy, development and detail. It lets us go back over every part of a website far more times than we could by hand.',
+    q: 'How do you work?',
+    a: 'Sebat runs as a software factory. Your requirements move through a production line of AI and automated tooling, from architecture to code, tests and deployment, with quality checks at every stage. Engineers review the work and decide when it is ready. It is how we deliver complex systems reliably and fast.',
   },
   {
-    q: 'Will it look AI-generated?',
-    a: 'No. We design around your company and its requirements first. Our AI then refines the layout, details, copy and interactions, and a person judges the result, until it feels distinctly yours.',
+    q: 'What do you mean by intelligence?',
+    a: 'We go beyond code. The systems we build understand their own data, notice what people would miss and handle routine decisions, so your software does more than store and display information. It helps run the company.',
   },
   {
-    q: 'We already have a website. Why change it?',
-    a: 'Because it is often where a new client or partner looks first. If it makes the company look smaller than it is, it is working against you.',
+    q: 'We already have software. Why change it?',
+    a: 'Because systems built to get by become the thing holding a company back. If your operations have outgrown your tools, they are working against you.',
   },
   {
     q: 'Who has the final say?',
@@ -67,7 +59,6 @@ export default function Page() {
         <nav className={styles.nav} aria-label="Main navigation">
           <a href="#sebat">Sebat</a>
           <a href="#approach">Approach</a>
-          <a href="#work">Work</a>
           <a href="#questions">Questions</a>
         </nav>
         <Link href="/start-project" className={styles.headerAction}>
@@ -79,7 +70,7 @@ export default function Page() {
 
       <section id="approach" className={styles.approach} aria-labelledby="approach-title">
         <h2 id="approach-title" className={styles.display}>
-          Most websites stop at good enough. We carry on.
+          We go beyond code. We give your system intelligence.
         </h2>
         <Passes />
         <ol className={styles.stages}>
@@ -90,13 +81,6 @@ export default function Page() {
             </li>
           ))}
         </ol>
-      </section>
-
-      <section id="work" className={styles.work} aria-labelledby="work-title">
-        <h2 id="work-title" className={styles.display}>
-          Selected work
-        </h2>
-        <WorkStack projects={projects} />
       </section>
 
       <section id="questions" className={styles.faq} aria-labelledby="questions-title">
@@ -119,7 +103,7 @@ export default function Page() {
       <section id="studio" className={styles.closing} aria-labelledby="closing-title">
         <Mark className={styles.closingMark} />
         <h2 id="closing-title" className={styles.closingTitle}>
-          Let your website catch up with your company.
+          Let your systems catch up with your company.
         </h2>
         <div className={styles.closingActions}>
           <Link href="/start-project" className={styles.plateButton}>
@@ -131,7 +115,7 @@ export default function Page() {
         </div>
         <footer className={styles.footer}>
           <p>
-            Sebat is a design and technology studio in Addis Ababa, founded in 2024 and part of Oriix.
+            Sebat is a technology studio in Addis Ababa, part of Oriix.
           </p>
           <p>© 2026 Sebat</p>
           <a href="#top">Back to top</a>
