@@ -9,14 +9,12 @@ export default function StartProjectPage() {
         <Link
           href="/"
           className="flex items-center gap-2 font-serif text-xl font-semibold tracking-[-0.04em]"
-          aria-label="ሰባትAI studio home"
+          aria-label="Sebat home"
         >
           <span className="flex size-8 items-center justify-center rounded-full border border-foreground font-sans text-lg font-bold leading-none">
             ፯
           </span>
-          <span>
-            ሰባትAI <span className="text-muted-foreground">studio</span>
-          </span>
+          <span>Sebat</span>
         </Link>
         <Link
           href="/"

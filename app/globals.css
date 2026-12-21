@@ -56,6 +56,20 @@
   --radius: 0.2rem;
 }
 
+/* The home page's own world. Scoped so the other routes keep their theme for now. */
+:root:has([data-world='graphite']) {
+  color-scheme: dark;
+  --background: #0B0C0D;
+  --foreground: #ECEEF0;
+  --muted: #1D1F21;
+  --muted-foreground: #A1A6AB;
+  --primary: #FF4D1C;
+  --primary-foreground: #0B0C0D;
+  --border: #2E3134;
+  --ring: #FF4D1C;
+  --ink: #0B0C0D;
+}
+
 @layer base {
   * { @apply border-border; }
   html { scroll-behavior: smooth; background: var(--background); }

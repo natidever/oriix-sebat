@@ -8,8 +8,8 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-mono-family
 const dmSerif = DM_Serif_Display({ subsets: ['latin'], weight: '400', variable: '--font-serif-family' })
 
 export const metadata: Metadata = {
-  title: 'ሰባትAI studio — Premium digital, without the premium overhead',
-  description: 'ሰባትAI studio is an independent web development and design studio creating considered digital experiences for ambitious teams.',
+  title: 'Sebat | Websites for established Ethiopian companies',
+  description: 'Sebat is a design studio in Addis Ababa. Our AI refines every detail and a person decides when it is finished.',
   generator: 'v0.app',
   icons: {
     icon: '/favicon.svg',
